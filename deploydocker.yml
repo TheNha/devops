@@ -5,7 +5,7 @@
     ansible_python_interpreter: /usr/bin/python3
   tasks:
   - name: download
-    shell: 'curl -u admin:***REMOVED*** -L "http://192.168.0.6:8081/service/rest/v1/search/assets/download?sort=version&repository=PythonDeploy" -H "accept: application/json" --output /home/ansibleadmin/main.zip'
+    shell: 'curl -u admin:admin -L "http://192.168.0.6:8081/service/rest/v1/search/assets/download?sort=version&repository=PythonDeploy" -H "accept: application/json" --output /home/ansibleadmin/main.zip'
     args:
       chdir: /home/ansibleadmin
   - name: unzip
